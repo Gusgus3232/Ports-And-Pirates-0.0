@@ -809470,7 +809470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5217823131335593521, guid: 265e44506ca9baf45883dd5190c03d3e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -3.9299927
+      value: -3.930008
       objectReference: {fileID: 0}
     - target: {fileID: 5217823131335593521, guid: 265e44506ca9baf45883dd5190c03d3e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -809849,6 +809849,10 @@ PrefabInstance:
     - target: {fileID: 8955870678615909887, guid: 7746b39e27613b549b9e598939dfd3cd, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8955870678615909887, guid: 7746b39e27613b549b9e598939dfd3cd, type: 3}
+      propertyPath: goldBalance
+      value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
