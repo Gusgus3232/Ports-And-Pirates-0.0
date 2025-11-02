@@ -25,8 +25,10 @@ public class ResourceTypesHandler : MonoBehaviour
     }
     private void Update()
     {
+        
         foreach (Resource r in resourceList)
         {
+
             r.SetTrueStock();
 
             //round sellprice to 1
@@ -42,7 +44,11 @@ public class ResourceTypesHandler : MonoBehaviour
     {
         for(int i = 0; i < resourceList.Count; i++)
         {
-          resourceList[i].weeksSinceLastSell++;
+            if (resourceList[i].currentSellOrderAmount > 0)
+            {
+                resourceList[i].weeksSinceLastSell++;
+            }
+        
           resourceList[i].weeksSinceLastBuy++;
         }
     }

@@ -31,13 +31,13 @@ public class TownGrow : MonoBehaviour
 
     [SerializeField] int weeksBeforeTownShrink;
     //Temporary stuff to display the bool
-    public bool test;
+    public bool hasEnoughResources;
 
 
     public bool tempHasShrunk;
     private void Update()
     {
-        test = HasEnoughReources();
+        hasEnoughResources = HasEnoughReources();
         DelayPriceChange();
     }
 

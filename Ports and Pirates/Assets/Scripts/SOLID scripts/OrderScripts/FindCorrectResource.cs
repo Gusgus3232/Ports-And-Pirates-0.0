@@ -15,6 +15,14 @@ public class FindCorrectResource : MonoBehaviour
     ResourceTypesHandler stockStorage;
     AcceptSellOrder acceptSellOrder;
 
+    FoodHandler foodHandler;
+    TownGrow townGrow;
+
+
+   
+
+
+
     public int currentSearchIteration;
     public enum SearchingState
     {
@@ -30,11 +38,21 @@ public class FindCorrectResource : MonoBehaviour
         //default initialization
         searchingState = SearchingState.LookingForResource;
         acceptSellOrder = GetComponent<AcceptSellOrder>();
+
+        townGrow = GetComponent<TownGrow>();
+        foodHandler = GetComponent<FoodHandler>();
+
+        GameObject.FindAnyObjectByType<EconomyManager>().OnWeekPass += FindCorrectResource_OnWeekPass;
+    }
+
+    private void FindCorrectResource_OnWeekPass(object sender, EventArgs e)
+    {
+        SelectSearchingState();
     }
 
     private void Update()
     {
-       
+
         switch (searchingState)
         {
             case SearchingState.LookingForResource:
@@ -47,11 +65,23 @@ public class FindCorrectResource : MonoBehaviour
                 SearchForResource(ResourceClassification.Luxery);
                 break;
 
-               
-                
-            
         }
     }
+
+    private void SelectSearchingState()
+    {
+        if(!foodHandler.hasEnoughFood)
+        {
+            searchingState = SearchingState.lookingForFood;
+        }else if(!townGrow.hasEnoughResources)
+        {
+            searchingState = SearchingState.LookingForResource;
+        }else
+        {
+            searchingState = SearchingState.LookingForLuxery;
+        }
+    }
+
     public void UpdateSearchIteration(int amount)
     {
         currentSearchIteration += amount;

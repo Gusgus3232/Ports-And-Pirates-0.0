@@ -8,7 +8,7 @@ public class PopulationManager : MonoBehaviour
     ResourceTypesHandler stockStorage;
     EconomyManager economyManager;
     TownGrow townGrow;
-
+    FoodHandler foodHandler;
     
 
     [Tooltip("How much to multiply Growth rate by weekly. will be updated every growth")]
@@ -22,6 +22,7 @@ public class PopulationManager : MonoBehaviour
         InitializeScriptReferences();
       
         AddEvents();
+       
     }
 
     private void InitializeScriptReferences()
@@ -29,6 +30,7 @@ public class PopulationManager : MonoBehaviour
         stockStorage = GetComponent<ResourceTypesHandler>();
         economyManager = FindAnyObjectByType<EconomyManager>();
         townGrow = GetComponent<TownGrow>();
+        foodHandler = GetComponent<FoodHandler>(); 
     }
 
     private void AddEvents()
@@ -57,7 +59,7 @@ public class PopulationManager : MonoBehaviour
 
     private void CalculatePopulation()
     {
-        if (HasEnoughFood())
+        if (foodHandler.hasEnoughFood)
         {
             population += (int)populationGrowthRate;
         }
@@ -65,7 +67,7 @@ public class PopulationManager : MonoBehaviour
 
     private bool HasEnoughFood()
     {
-        bool hasEnoughResources = false;
+        bool hasEnoughFood = false;
       
         for(int i = 0; i < stockStorage.resourceList.Count; i++)
         {
@@ -73,17 +75,19 @@ public class PopulationManager : MonoBehaviour
             if (stockStorage.resourceList[i].trueStock > 0 && 
                 stockStorage.resourceList[i].resourceClassification == ResourceClassification.Food)
             {
-                hasEnoughResources = true;
+                hasEnoughFood = true;
             }
             else if(stockStorage.resourceList[i].resourceClassification == ResourceClassification.Food)
             {
-                hasEnoughResources = false;
+                hasEnoughFood = false;
             }
         }
-        return hasEnoughResources;
+        return hasEnoughFood;
     }
     void CapPopProduction()
     {
         //To do: limit the production, maybe if all the stocks are at least half of the growth threshold?
     }
+
+    
 }
