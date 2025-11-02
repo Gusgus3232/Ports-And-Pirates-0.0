@@ -214,6 +214,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &10677643
 MonoBehaviour:
@@ -245,6 +256,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &10677652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10677639}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &10677653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10677639}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &42433744 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -353,6 +392,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &42433756
 MonoBehaviour:
@@ -368,6 +418,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &42433764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 42433744}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &42433765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 42433744}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &69914519
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -522,6 +600,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 95860583}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 95860592}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 95860591}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &73707619 stripped
 GameObject:
@@ -601,6 +685,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &73707622
 MonoBehaviour:
@@ -646,6 +741,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &73707639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 73707619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &73707640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 73707619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &95860571 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -724,6 +847,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &95860574
 MonoBehaviour:
@@ -769,6 +903,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &95860591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 95860571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &95860592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 95860571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &124044599
 GameObject:
   m_ObjectHideFlags: 0
@@ -940,6 +1102,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &144406175
 MonoBehaviour:
@@ -971,6 +1144,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &144406184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144406171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &144406185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144406171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &176578198
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1125,6 +1326,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 319479741}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 319479753}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 319479752}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &180066252 stripped
 GameObject:
@@ -1204,6 +1411,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &180066255
 MonoBehaviour:
@@ -1249,6 +1467,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &180066272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180066252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &180066273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180066252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &260119320 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -1327,6 +1573,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &260119323
 MonoBehaviour:
@@ -1372,6 +1629,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &260119340
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260119320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &260119341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260119320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &269726552
 GameObject:
   m_ObjectHideFlags: 0
@@ -115680,6 +115965,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &319479743
 MonoBehaviour:
@@ -115711,6 +116007,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &319479752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 319479739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &319479753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 319479739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &319510842
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -115865,6 +116189,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1097984913}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1097984922}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1097984921}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &321089737
 PrefabInstance:
@@ -116020,6 +116350,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 42433756}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 42433765}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 42433764}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &354507672 stripped
 GameObject:
@@ -116099,6 +116435,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &354507675
 MonoBehaviour:
@@ -116144,6 +116491,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &354507692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354507672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &354507693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354507672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &367330357 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -116236,6 +116611,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &367330361
 MonoBehaviour:
@@ -116267,6 +116653,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &367330370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 367330357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &367330371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 367330357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &371546461 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -116359,6 +116773,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &371546465
 MonoBehaviour:
@@ -116390,6 +116815,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &371546474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371546461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &371546475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371546461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &384018281
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -116544,6 +116997,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 367330359}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 367330371}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 367330370}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &428216574
 PrefabInstance:
@@ -116699,6 +117158,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 144406173}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 144406185}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 144406184}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &447840839
 GameObject:
@@ -806590,6 +807055,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &489598375
 MonoBehaviour:
@@ -806621,6 +807097,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &489598384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 489598371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &489598385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 489598371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &497361237
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -806775,6 +807279,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 786932006}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 786932015}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 786932014}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &510398142
 PrefabInstance:
@@ -806930,6 +807440,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 371546463}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 371546475}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 371546474}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &593828145 stripped
 GameObject:
@@ -807009,6 +807525,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &593828148
 MonoBehaviour:
@@ -807054,6 +807581,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &593828165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593828145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &593828166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593828145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &596082779 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -807132,6 +807687,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &596082782
 MonoBehaviour:
@@ -807177,6 +807743,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &596082799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596082779}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &596082800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596082779}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &614510746 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -807255,6 +807849,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &614510749
 MonoBehaviour:
@@ -807300,6 +807905,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &614510766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 614510746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &614510767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 614510746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &624755257 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -807392,6 +808025,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &624755261
 MonoBehaviour:
@@ -807423,6 +808067,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &624755270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 624755257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &624755271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 624755257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!224 &639077794 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5217823131335593521, guid: 265e44506ca9baf45883dd5190c03d3e, type: 3}
@@ -807582,6 +808254,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1394058117}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1394058129}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1394058128}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &727770807
 PrefabInstance:
@@ -807737,6 +808415,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 260119332}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 260119341}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 260119340}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &738057592 stripped
 GameObject:
@@ -807816,6 +808500,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &738057595
 MonoBehaviour:
@@ -807861,6 +808556,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &738057612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738057592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &738057613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738057592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &748902959 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -807939,6 +808662,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &748902962
 MonoBehaviour:
@@ -807984,6 +808718,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &748902979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748902959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &748902980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748902959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &751074801
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -808138,6 +808900,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1928459772}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1928459781}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1928459780}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &765351736
 PrefabInstance:
@@ -808293,6 +809061,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1819547770}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1819547779}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1819547778}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &771073082
 PrefabInstance:
@@ -808448,6 +809222,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1852757721}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1852757733}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1852757732}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &780834239
 PrefabInstance:
@@ -808603,6 +809383,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 10677641}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 10677653}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 10677652}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &786931994 stripped
 GameObject:
@@ -808682,6 +809468,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &786931997
 MonoBehaviour:
@@ -808727,6 +809524,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &786932014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 786931994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &786932015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 786931994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &797415626 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -808805,6 +809630,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &797415629
 MonoBehaviour:
@@ -808850,6 +809686,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &797415646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 797415626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &797415647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 797415626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &798389656
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -809004,6 +809868,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1723205188}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1723205197}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1723205196}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &811787472
 PrefabInstance:
@@ -809159,6 +810029,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 614510758}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 614510767}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 614510766}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &820377813 stripped
 GameObject:
@@ -809238,6 +810114,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &820377816
 MonoBehaviour:
@@ -809283,6 +810170,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &820377833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 820377813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &820377834
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 820377813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &874166845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -809437,6 +810352,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1929778926}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1929778938}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1929778937}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &923404787
 GameObject:
@@ -809797,6 +810718,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 593828157}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 593828166}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 593828165}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &948354130
 GameObject:
@@ -810123,6 +811050,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1176079813}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1176079825}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1176079824}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1078938402 stripped
 GameObject:
@@ -810284,6 +811217,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1097984904
 MonoBehaviour:
@@ -810329,6 +811273,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &1097984921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097984901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1097984922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097984901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1130154664
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -810483,6 +811455,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 596082791}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 596082800}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 596082799}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1165658311 stripped
 GameObject:
@@ -810576,6 +811554,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1165658315
 MonoBehaviour:
@@ -810607,6 +811596,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1165658324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165658311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1165658325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165658311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1172085505 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -810699,6 +811716,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1172085509
 MonoBehaviour:
@@ -810730,6 +811758,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1172085518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1172085505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1172085519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1172085505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1176079811 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -810822,6 +811878,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1176079815
 MonoBehaviour:
@@ -810853,6 +811920,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1176079824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1176079811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1176079825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1176079811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1213680527
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -811007,6 +812102,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1687369749}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1687369761}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1687369760}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &1261267331
 PrefabInstance:
@@ -811162,6 +812263,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 354507684}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 354507693}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 354507692}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1268564976
 GameObject:
@@ -811384,6 +812491,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1683948512}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1683948524}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1683948523}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &1313711476
 PrefabInstance:
@@ -811539,6 +812652,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 820377825}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 820377834}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 820377833}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &1355596550
 PrefabInstance:
@@ -811694,6 +812813,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1165658313}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1165658325}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1165658324}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1364444531
 GameObject:
@@ -811873,6 +812998,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1394058119
 MonoBehaviour:
@@ -811904,6 +813040,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1394058128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1394058115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1394058129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1394058115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1434039621
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -812058,6 +813222,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 738057604}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 738057613}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 738057612}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1565131739 stripped
 GameObject:
@@ -812137,6 +813307,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1565131742
 MonoBehaviour:
@@ -812182,6 +813363,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &1565131759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1565131739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1565131760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1565131739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1683948510 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -812274,6 +813483,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1683948514
 MonoBehaviour:
@@ -812305,6 +813525,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1683948523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683948510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1683948524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683948510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1687369747 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -812397,6 +813645,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1687369751
 MonoBehaviour:
@@ -812428,6 +813687,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1687369760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687369747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1687369761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687369747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1723205176 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -812506,6 +813793,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1723205179
 MonoBehaviour:
@@ -812551,6 +813849,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &1723205196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723205176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1723205197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723205176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1729862400
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -812705,6 +814031,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 73707631}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 73707640}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 73707639}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1735532216
 GameObject:
@@ -812834,6 +814166,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1804318766
 MonoBehaviour:
@@ -812865,6 +814208,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1804318775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804318762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1804318776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804318762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1813325263
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -813019,6 +814390,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1804318764}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1804318776}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1804318775}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1819547758 stripped
 GameObject:
@@ -813098,6 +814475,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1819547761
 MonoBehaviour:
@@ -813143,6 +814531,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &1819547778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1819547758}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1819547779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1819547758}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1824626691
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -813297,6 +814713,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1942684644}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1942684656}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1942684655}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1852757719 stripped
 GameObject:
@@ -813390,6 +814812,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1852757723
 MonoBehaviour:
@@ -813421,6 +814854,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1852757732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1852757719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1852757733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1852757719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1854007153
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -813575,6 +815036,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 180066264}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 180066273}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 180066272}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &1854717007
 PrefabInstance:
@@ -813730,6 +815197,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 797415638}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 797415647}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 797415646}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &1883317049
 PrefabInstance:
@@ -813994,6 +815467,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1172085507}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1172085519}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1172085518}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &1928459760 stripped
 GameObject:
@@ -814073,6 +815552,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1928459763
 MonoBehaviour:
@@ -814118,6 +815608,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodConsumptionMultiplier: 0.01
   hasEnoughFood: 1
+--- !u!114 &1928459780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1928459760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1928459781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1928459760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1929778924 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -814210,6 +815728,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1929778928
 MonoBehaviour:
@@ -814241,6 +815770,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1929778937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1929778924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1929778938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1929778924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1 &1942684642 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
@@ -814333,6 +815890,17 @@ MonoBehaviour:
     currentSellOrderAmount: 0
     weeksSinceLastSell: 0
     weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
   defaultItemPrice: 50
 --- !u!114 &1942684646
 MonoBehaviour:
@@ -814364,6 +815932,34 @@ MonoBehaviour:
   searchingState: 0
   desiredResource: 
   currentSearchIteration: 0
+--- !u!114 &1942684655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1942684642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+--- !u!114 &1942684656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1942684642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  luxeryConsumptionMultiplier: 0.01
+  hasEnoughLuxeryItems: 1
 --- !u!1001 &1959182305
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -814518,6 +816114,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1565131751}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1565131760}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1565131759}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &1973799542
 PrefabInstance:
@@ -814772,6 +816374,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 748902971}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 748902980}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 748902979}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &2031489707
 PrefabInstance:
@@ -814927,6 +816535,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 624755259}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 624755271}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 624755270}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1001 &2118452495
 PrefabInstance:
@@ -815082,6 +816696,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 489598373}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 489598385}
+    - targetCorrespondingSourceObject: {fileID: 6854521145273568793, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 489598384}
   m_SourcePrefab: {fileID: 100100000, guid: 3d135932cfa69514aa59ddeb9b08316e, type: 3}
 --- !u!1 &2119450703
 GameObject:
