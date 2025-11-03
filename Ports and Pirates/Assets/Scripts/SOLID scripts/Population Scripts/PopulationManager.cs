@@ -14,13 +14,16 @@ public class PopulationManager : MonoBehaviour
     [Tooltip("How much to multiply Growth rate by weekly. will be updated every growth")]
     [SerializeField] float populationGrowthRateMultiplier;
     [SerializeField] float populationGrowthRate;
+    [SerializeField] float lowFoodHappinessModifier;
 
+    [Tooltip("Chance of population dying every week will be one out of this number")]
+    [SerializeField] int weeklyDeathChance;
     public int population;
 
     private void Start()
     {
         InitializeScriptReferences();
-      
+        
         AddEvents();
        
     }
@@ -63,27 +66,17 @@ public class PopulationManager : MonoBehaviour
         {
             population += (int)populationGrowthRate;
         }
-    }
-
-    private bool HasEnoughFood()
-    {
-        bool hasEnoughFood = false;
-      
-        for(int i = 0; i < stockStorage.resourceList.Count; i++)
+        else
         {
-            //second line may need to change. only grows if it has some of EVERY item classified as material
-            if (stockStorage.resourceList[i].trueStock > 0 && 
-                stockStorage.resourceList[i].resourceClassification == ResourceClassification.Food)
+            GetComponent<HappinessManager>().SubtractHappiness((int)lowFoodHappinessModifier);
+            if(UnityEngine.Random.Range(0, weeklyDeathChance) == 0 )
             {
-                hasEnoughFood = true;
-            }
-            else if(stockStorage.resourceList[i].resourceClassification == ResourceClassification.Food)
-            {
-                hasEnoughFood = false;
+                population -= (int)populationGrowthRate;
             }
         }
-        return hasEnoughFood;
     }
+
+
     void CapPopProduction()
     {
         //To do: limit the production, maybe if all the stocks are at least half of the growth threshold?

@@ -9,10 +9,13 @@ public class LuxeryHandler : MonoBehaviour
     EconomyManager economyManager;
     List<Resource> luxeryItemList = new List<Resource>();
 
-    public int luxeryVariety;
+    public float luxeryVariety;
 
+    [SerializeField] float maxHappinessAddition;
+    public float currentHappinessAddition;
     [SerializeField] float luxeryConsumptionMultiplier;
-
+    public float listLength;
+  
     public bool hasEnoughLuxeryItems = true;
 
     private void Awake()
@@ -25,11 +28,13 @@ public class LuxeryHandler : MonoBehaviour
     {
         InitializeList();
         economyManager.OnWeekPass += EconomyManager_OnWeekPass;
+        listLength = luxeryItemList.Count;  
     }
 
     private void EconomyManager_OnWeekPass(object sender, EventArgs e)
     {
         ConsumeLuxery();
+        GetComponent<HappinessManager>().AddHappiness((int)currentHappinessAddition);
     }
 
     private void InitializeList()
@@ -44,9 +49,14 @@ public class LuxeryHandler : MonoBehaviour
     }
     private void Update()
     {
-        CheckLuxery();
+        CheckLuxery();     
+        
+        CalculateAddition();
+    }
 
-        SetHappiness();
+    private void CalculateAddition()
+    {
+       currentHappinessAddition = maxHappinessAddition * (luxeryVariety / listLength);
     }
 
     private void CheckLuxery()
@@ -110,10 +120,7 @@ public class LuxeryHandler : MonoBehaviour
 
     }
 
-    void SetHappiness()
-    {
-
-    }
+  
 }
 
 
