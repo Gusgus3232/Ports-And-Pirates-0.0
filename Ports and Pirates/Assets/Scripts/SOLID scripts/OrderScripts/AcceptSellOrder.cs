@@ -6,6 +6,7 @@ using System.Linq;
 using System.Reflection;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.AI;
 
 public class AcceptSellOrder : MonoBehaviour
 {
@@ -141,7 +142,10 @@ public class AcceptSellOrder : MonoBehaviour
             order.buyer = this.gameObject;
 
 
-            var ship = Instantiate(merchantShip, transform.position, transform.rotation);
+            var ship = Instantiate(merchantShip);
+
+            ship.GetComponent<NavMeshAgent>().Warp(transform.position);
+
             ship.GetComponent<MerchantShipMovement>().nodePos = order.location;
             ship.GetComponent<MerchantShipAcceptOrder>().currentOrder = order;
             ship.GetComponent<MerchantShipAcceptOrder>().currentOrder.orderID = order.orderID;

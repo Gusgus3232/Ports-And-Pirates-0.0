@@ -14,6 +14,8 @@ public class MerchantShipAcceptOrder : MonoBehaviour
     CreateSellOrder sellerScript;
     public SellOrder currentOrder;
 
+    [SerializeField] float distanceBeforeReturn;
+
     ResourceTypesHandler sellerStockStorage;
     
 
@@ -85,7 +87,7 @@ public class MerchantShipAcceptOrder : MonoBehaviour
     private void ReturnHome()
     {
         GetComponent<MerchantShipMovement>().nodePos = currentOrder.buyer.transform.position;
-        if (Vector2.Distance(gameObject.transform.position, currentOrder.buyer.transform.position) <= 2)
+        if (Vector2.Distance(gameObject.transform.position, currentOrder.buyer.transform.position) <= distanceBeforeReturn)
         {
             currentOrder.buyer.GetComponent<TownGoldManager>().goldBalance += goldManager.goldBalance;
 

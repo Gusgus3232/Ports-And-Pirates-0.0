@@ -38,7 +38,7 @@ public class MerchantShipMovement : MonoBehaviour
     {
 
         //always try to move
-        if (Vector2.Distance(transform.position, nodePos) > nodeDistanceBuffer)
+        if (Vector3.Distance(transform.position, nodePos) > nodeDistanceBuffer)
         {
             Move();
         }
@@ -72,15 +72,7 @@ public class MerchantShipMovement : MonoBehaviour
 
     void Rotate()
     {
-        //make players rotation look just dandy
-        if (directionToGo.x < 0)
-        {
-            transform.rotation = Quaternion.Euler(0, 180, 0);
-        }
-        else
-        {
-            transform.rotation = Quaternion.Euler(0, 0, 0);
-        }
+        transform.LookAt(new Vector3(nodePos.x, transform.position.y, nodePos.z));
     }
 
     void CheckForMoveMent()
