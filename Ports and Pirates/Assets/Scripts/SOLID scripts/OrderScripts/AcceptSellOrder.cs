@@ -77,7 +77,7 @@ public class AcceptSellOrder : MonoBehaviour
 
         foreach (GameObject go in allTowns)
         {
-            if (Vector2.Distance(gameObject.transform.position, go.transform.position) < closeTownDistance && go != this.gameObject)
+            if (Vector3.Distance(gameObject.transform.position, go.transform.position) < closeTownDistance && go != this.gameObject)
             {
                 closeTowns.Add(go);
             }

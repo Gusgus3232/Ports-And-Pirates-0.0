@@ -75,13 +75,8 @@ public class MerchantShipAcceptOrder : MonoBehaviour
             //tell parent town
             currentOrder.buyer.GetComponent<AcceptSellOrder>().currentShips--;
 
-            
             hasAccepted = true;
         }
-       
-        
-        
-       
     }
 
     private void ReturnHome()
@@ -94,8 +89,6 @@ public class MerchantShipAcceptOrder : MonoBehaviour
 
             currentOrder.buyer.GetComponent<ResourceTypesHandler>().resourceList[currentOrder.resourceIndex].stock 
                 += GetComponent<MerchantShipStockStorage>().resourceList[currentOrder.resourceIndex].stock;
-
-
 
             var ordersDict = sellerScript.sellOrderList;
 

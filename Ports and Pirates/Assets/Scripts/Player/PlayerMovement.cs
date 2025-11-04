@@ -27,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
         nodePos = transform.position;
         playerAgent = GetComponent<NavMeshAgent>();
         path = new NavMeshPath();
+        GetComponent<NavMeshAgent>().updateRotation = true;
     }
     private void FixedUpdate()
     {
@@ -93,7 +94,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Rotate()
     {
-        transform.LookAt(oldPos - transform.position);
+      //  transform.LookAt(new Vector3(nodePos.x, transform.position.y, nodePos.z));
     }
 
     void CheckForMoveMent()

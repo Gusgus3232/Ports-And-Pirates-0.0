@@ -191,7 +191,7 @@ public class SellOrder
     public bool isPending;
     public GameObject buyer;
     public GameObject seller;
-    public Vector2 location;
+    public Vector3 location;
     public string orderID;
     public EconomyManager economyManager;
 

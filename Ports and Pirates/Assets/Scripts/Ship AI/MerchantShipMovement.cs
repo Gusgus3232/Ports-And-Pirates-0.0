@@ -15,7 +15,7 @@ public class MerchantShipMovement : MonoBehaviour
     public float snapValue;
     Vector3 oldPos;
 
-    public Vector2 destination;
+    public Vector3 destination;
     public NavMeshPath path;
 
     public bool hasClearPath;
@@ -52,7 +52,11 @@ public class MerchantShipMovement : MonoBehaviour
     }
     void SpawnNode()
     {
-       nodePos = destination;
+       
+        
+            nodePos = destination;
+        
+      
     }
     void Move()
     {
