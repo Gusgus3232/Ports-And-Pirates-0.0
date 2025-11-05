@@ -452,6 +452,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7549452309390451802, guid: 903b42b273ca58e4eb7d5f567f0bfa3e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5602385778655139499}
+    - targetCorrespondingSourceObject: {fileID: 7549452309390451802, guid: 903b42b273ca58e4eb7d5f567f0bfa3e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2967266920109047051}
   m_SourcePrefab: {fileID: 100100000, guid: 903b42b273ca58e4eb7d5f567f0bfa3e, type: 3}
 --- !u!4 &2102777509560445765 stripped
 Transform:
@@ -485,3 +488,22 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 0}
+--- !u!114 &2967266920109047051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8020960694427519508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 0
+  m_AffectedAgents: ffffffff
