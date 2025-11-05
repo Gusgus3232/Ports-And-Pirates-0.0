@@ -25,7 +25,7 @@ public class MerchantShipMovement : MonoBehaviour
         nodePos = transform.position;
         shipAgent = GetComponent<NavMeshAgent>();
         path = new NavMeshPath();
-
+        GetComponent<NavMeshAgent>().updateRotation = true;
         SpawnNode();
         directionToGo = nodePos - transform.position;
     }
@@ -76,7 +76,7 @@ public class MerchantShipMovement : MonoBehaviour
 
     void Rotate()
     {
-        transform.LookAt(new Vector3(nodePos.x, transform.position.y, nodePos.z));
+       
     }
 
     void CheckForMoveMent()
