@@ -122,16 +122,36 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!4 &34182332 stripped
+--- !u!4 &34182332
 Transform:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
   m_PrefabInstance: {fileID: 669993945}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &109623532 stripped
+  m_GameObject: {fileID: 1311021995}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -2.45, y: 3.8, z: -7.84472}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1268564977}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &109623532
 Transform:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
   m_PrefabInstance: {fileID: 1278345409}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 8.3, y: -5.1, z: -7.84472}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1268564977}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &124044599
 GameObject:
   m_ObjectHideFlags: 0
@@ -211,6 +231,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2119450705}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &218411217
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1363294413}
+  - component: {fileID: 1363294426}
+  - component: {fileID: 1363294425}
+  - component: {fileID: 1363294424}
+  - component: {fileID: 1363294423}
+  - component: {fileID: 1363294422}
+  - component: {fileID: 1363294421}
+  - component: {fileID: 1363294420}
+  - component: {fileID: 1363294419}
+  - component: {fileID: 1363294418}
+  - component: {fileID: 1363294417}
+  - component: {fileID: 1363294416}
+  - component: {fileID: 1363294415}
+  - component: {fileID: 1363294414}
+  m_Layer: 0
+  m_Name: Town Prefab (8)
+  m_TagString: Town
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1 &269726552
 GameObject:
   m_ObjectHideFlags: 0
@@ -114747,11 +114796,21 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
---- !u!4 &455101833 stripped
+--- !u!4 &455101833
 Transform:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
   m_PrefabInstance: {fileID: 448634068}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 14.3, y: -12.9, z: -7.84472}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1268564977}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &487370945
 GameObject:
   m_ObjectHideFlags: 0
@@ -804514,6 +804573,381 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+--- !u!1 &694117168
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 455101833}
+  - component: {fileID: 694117181}
+  - component: {fileID: 694117180}
+  - component: {fileID: 694117179}
+  - component: {fileID: 694117178}
+  - component: {fileID: 694117177}
+  - component: {fileID: 694117176}
+  - component: {fileID: 694117175}
+  - component: {fileID: 694117174}
+  - component: {fileID: 694117173}
+  - component: {fileID: 694117172}
+  - component: {fileID: 694117171}
+  - component: {fileID: 694117170}
+  - component: {fileID: 694117169}
+  m_Layer: 0
+  m_Name: Town Prefab (6)
+  m_TagString: Town
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &694117169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7979367727986862756, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+  maxHappiness: 100
+--- !u!114 &694117170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1197983499366640401, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  maxHappinessAddition: 2
+  currentHappinessAddition: 0
+  luxeryConsumptionMultiplier: 0.01
+  listLength: 0
+  hasEnoughLuxeryItems: 1
+--- !u!114 &694117171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6454009294984942803, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29300ba2047b672409cb56b7691db734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  foodConsumptionMultiplier: 0.01
+  hasEnoughFood: 1
+--- !u!114 &694117172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3126d8c0eec7f644c96e1aece3042122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceList:
+  - name: Wood
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Rock
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Metal
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Fish
+    resourceClassification: 1
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Jewelry
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  defaultItemPrice: 100
+--- !u!114 &694117173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f9a41d7bdbc13438811fdc2cf79fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  populationGrowthRateMultiplier: 1.1
+  populationGrowthRate: 1
+  lowFoodHappinessModifier: 3
+  weeklyDeathChance: 2
+  population: 250
+--- !u!114 &694117174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6979857941857695232, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2cb0a85ca318340978547070310bfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  searchingState: 0
+  desiredResource: 
+  currentSearchIteration: 0
+--- !u!114 &694117175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29d75d03817b784085261f968b731e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  closeTowns: []
+  closeTownDistance: 400
+  currentShips: 0
+  shipSlots: 1
+  desiredResourceName: 
+  merchantShip: {fileID: 2318830815864880411, guid: 469ca6ad5d15e144ab227ea2e91d7dc9, type: 3}
+  weeksBeforePriceChange: 10
+  sellPriceIncreaseMultiplier: 1.1
+  sellPriceDecreaseMultiplier: 0.99
+  sellStackSize: 0
+--- !u!114 &694117176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fcc78c42198084ab3ec993332e974f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localSellPriceList: []
+  goldBalance: 5000
+--- !u!114 &694117177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d53b2e94a281f347a8b4dc006e3f0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sellOrderList: []
+  sellStackSize: 10
+  maxSellOrderAmount: 10
+  weeksBeforePriceChange: 5
+  priceIncreaseMultiplier: 1.01
+  priceLowerMultiplier: 0.99
+--- !u!114 &694117178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6839216672559925697, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dc2c83bd0ddf4741bce73c8ba2b8b73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  townLevel: 0
+  growthPopulationThreshold: 250
+  perGrowthPopMultiplier: 1.05
+  growthResourceThreshold: 10
+  perGrowthResourceMultiplier: 1.5
+  weeksBeforeTownShrink: 10
+  hasEnoughResources: 0
+  tempHasShrunk: 0
+--- !u!114 &694117179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3671699066608020450, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35eb3462c28b1964eb2ceb04503b51ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  productionRate: 10
+  productionRateMultiplier: 1
+  maxBaselineProductionCap: 1
+  specializedTypeModifier: 10
+  weakResourceModifier: 0
+  specializedResourceName: 
+  omitedResourceName: 
+--- !u!114 &694117180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1591568279041733141, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d34ed82b895c148a8a06fac6659589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceTypesList: 
+  resourceStocksList: 
+--- !u!212 &694117181
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8900154958841437063, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 448634068}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694117168}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -603925637
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1297381242, guid: d3d842deb675d59498950d731b3eaa6f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 1
+  m_SpriteTileMode: 1
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &758166099
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1195927977}
+  - component: {fileID: 1195927990}
+  - component: {fileID: 1195927989}
+  - component: {fileID: 1195927988}
+  - component: {fileID: 1195927987}
+  - component: {fileID: 1195927986}
+  - component: {fileID: 1195927985}
+  - component: {fileID: 1195927984}
+  - component: {fileID: 1195927983}
+  - component: {fileID: 1195927982}
+  - component: {fileID: 1195927981}
+  - component: {fileID: 1195927980}
+  - component: {fileID: 1195927979}
+  - component: {fileID: 1195927978}
+  m_Layer: 0
+  m_Name: Town Prefab (7)
+  m_TagString: Town
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1 &923404787
 GameObject:
   m_ObjectHideFlags: 0
@@ -805065,16 +805499,353 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
---- !u!4 &1179413687 stripped
+--- !u!4 &1179413687
 Transform:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
   m_PrefabInstance: {fileID: 308322187}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &1195927977 stripped
+  m_GameObject: {fileID: 1308929070}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 33.2, y: 6.9, z: -7.84472}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1268564977}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1195927977
 Transform:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
   m_PrefabInstance: {fileID: 1108685946}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 40.5, y: -13.2, z: -7.84472}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1268564977}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1195927978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7979367727986862756, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+  maxHappiness: 100
+--- !u!114 &1195927979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1197983499366640401, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  maxHappinessAddition: 2
+  currentHappinessAddition: 0
+  luxeryConsumptionMultiplier: 0.01
+  listLength: 0
+  hasEnoughLuxeryItems: 1
+--- !u!114 &1195927980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6454009294984942803, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29300ba2047b672409cb56b7691db734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  foodConsumptionMultiplier: 0.01
+  hasEnoughFood: 1
+--- !u!114 &1195927981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3126d8c0eec7f644c96e1aece3042122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceList:
+  - name: Wood
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Rock
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Metal
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Fish
+    resourceClassification: 1
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Jewelry
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  defaultItemPrice: 100
+--- !u!114 &1195927982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f9a41d7bdbc13438811fdc2cf79fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  populationGrowthRateMultiplier: 1.1
+  populationGrowthRate: 1
+  lowFoodHappinessModifier: 3
+  weeklyDeathChance: 2
+  population: 250
+--- !u!114 &1195927983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6979857941857695232, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2cb0a85ca318340978547070310bfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  searchingState: 0
+  desiredResource: 
+  currentSearchIteration: 0
+--- !u!114 &1195927984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29d75d03817b784085261f968b731e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  closeTowns: []
+  closeTownDistance: 400
+  currentShips: 0
+  shipSlots: 1
+  desiredResourceName: 
+  merchantShip: {fileID: 2318830815864880411, guid: 469ca6ad5d15e144ab227ea2e91d7dc9, type: 3}
+  weeksBeforePriceChange: 10
+  sellPriceIncreaseMultiplier: 1.1
+  sellPriceDecreaseMultiplier: 0.99
+  sellStackSize: 0
+--- !u!114 &1195927985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fcc78c42198084ab3ec993332e974f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localSellPriceList: []
+  goldBalance: 5000
+--- !u!114 &1195927986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d53b2e94a281f347a8b4dc006e3f0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sellOrderList: []
+  sellStackSize: 10
+  maxSellOrderAmount: 10
+  weeksBeforePriceChange: 5
+  priceIncreaseMultiplier: 1.01
+  priceLowerMultiplier: 0.99
+--- !u!114 &1195927987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6839216672559925697, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dc2c83bd0ddf4741bce73c8ba2b8b73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  townLevel: 0
+  growthPopulationThreshold: 250
+  perGrowthPopMultiplier: 1.05
+  growthResourceThreshold: 10
+  perGrowthResourceMultiplier: 1.5
+  weeksBeforeTownShrink: 10
+  hasEnoughResources: 0
+  tempHasShrunk: 0
+--- !u!114 &1195927988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3671699066608020450, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35eb3462c28b1964eb2ceb04503b51ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  productionRate: 10
+  productionRateMultiplier: 1
+  maxBaselineProductionCap: 1
+  specializedTypeModifier: 10
+  weakResourceModifier: 0
+  specializedResourceName: 
+  omitedResourceName: 
+--- !u!114 &1195927989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1591568279041733141, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d34ed82b895c148a8a06fac6659589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceTypesList: 
+  resourceStocksList: 
+--- !u!212 &1195927990
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8900154958841437063, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1108685946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758166099}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -603925637
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1297381242, guid: d3d842deb675d59498950d731b3eaa6f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 1
+  m_SpriteTileMode: 1
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &1268564976
 GameObject:
   m_ObjectHideFlags: 0
@@ -805104,7 +805875,7 @@ Transform:
   m_LocalScale: {x: 10, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1802241517164283627}
+  - {fileID: 2647833998863766773}
   - {fileID: 34182332}
   - {fileID: 109623532}
   - {fileID: 1179413687}
@@ -805206,11 +805977,1030 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
---- !u!4 &1363294413 stripped
+--- !u!1 &1308929070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1179413687}
+  - component: {fileID: 1308929083}
+  - component: {fileID: 1308929082}
+  - component: {fileID: 1308929081}
+  - component: {fileID: 1308929080}
+  - component: {fileID: 1308929079}
+  - component: {fileID: 1308929078}
+  - component: {fileID: 1308929077}
+  - component: {fileID: 1308929076}
+  - component: {fileID: 1308929075}
+  - component: {fileID: 1308929074}
+  - component: {fileID: 1308929073}
+  - component: {fileID: 1308929072}
+  - component: {fileID: 1308929071}
+  m_Layer: 0
+  m_Name: Town Prefab (5)
+  m_TagString: Town
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1308929071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7979367727986862756, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+  maxHappiness: 100
+--- !u!114 &1308929072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1197983499366640401, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  maxHappinessAddition: 2
+  currentHappinessAddition: 0
+  luxeryConsumptionMultiplier: 0.01
+  listLength: 0
+  hasEnoughLuxeryItems: 1
+--- !u!114 &1308929073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6454009294984942803, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29300ba2047b672409cb56b7691db734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  foodConsumptionMultiplier: 0.01
+  hasEnoughFood: 1
+--- !u!114 &1308929074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3126d8c0eec7f644c96e1aece3042122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceList:
+  - name: Wood
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Rock
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Metal
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Fish
+    resourceClassification: 1
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Jewelry
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  defaultItemPrice: 100
+--- !u!114 &1308929075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f9a41d7bdbc13438811fdc2cf79fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  populationGrowthRateMultiplier: 1.1
+  populationGrowthRate: 1
+  lowFoodHappinessModifier: 3
+  weeklyDeathChance: 2
+  population: 250
+--- !u!114 &1308929076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6979857941857695232, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2cb0a85ca318340978547070310bfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  searchingState: 0
+  desiredResource: 
+  currentSearchIteration: 0
+--- !u!114 &1308929077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29d75d03817b784085261f968b731e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  closeTowns: []
+  closeTownDistance: 400
+  currentShips: 0
+  shipSlots: 1
+  desiredResourceName: 
+  merchantShip: {fileID: 2318830815864880411, guid: 469ca6ad5d15e144ab227ea2e91d7dc9, type: 3}
+  weeksBeforePriceChange: 10
+  sellPriceIncreaseMultiplier: 1.1
+  sellPriceDecreaseMultiplier: 0.99
+  sellStackSize: 0
+--- !u!114 &1308929078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fcc78c42198084ab3ec993332e974f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localSellPriceList: []
+  goldBalance: 5000
+--- !u!114 &1308929079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d53b2e94a281f347a8b4dc006e3f0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sellOrderList: []
+  sellStackSize: 10
+  maxSellOrderAmount: 10
+  weeksBeforePriceChange: 5
+  priceIncreaseMultiplier: 1.01
+  priceLowerMultiplier: 0.99
+--- !u!114 &1308929080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6839216672559925697, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dc2c83bd0ddf4741bce73c8ba2b8b73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  townLevel: 0
+  growthPopulationThreshold: 250
+  perGrowthPopMultiplier: 1.05
+  growthResourceThreshold: 10
+  perGrowthResourceMultiplier: 1.5
+  weeksBeforeTownShrink: 10
+  hasEnoughResources: 0
+  tempHasShrunk: 0
+--- !u!114 &1308929081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3671699066608020450, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35eb3462c28b1964eb2ceb04503b51ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  productionRate: 10
+  productionRateMultiplier: 1
+  maxBaselineProductionCap: 1
+  specializedTypeModifier: 10
+  weakResourceModifier: 0
+  specializedResourceName: 
+  omitedResourceName: 
+--- !u!114 &1308929082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1591568279041733141, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d34ed82b895c148a8a06fac6659589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceTypesList: 
+  resourceStocksList: 
+--- !u!212 &1308929083
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8900154958841437063, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 308322187}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308929070}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -603925637
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1297381242, guid: d3d842deb675d59498950d731b3eaa6f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 1
+  m_SpriteTileMode: 1
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &1311021995
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 34182332}
+  - component: {fileID: 1311022008}
+  - component: {fileID: 1311022007}
+  - component: {fileID: 1311022006}
+  - component: {fileID: 1311022005}
+  - component: {fileID: 1311022004}
+  - component: {fileID: 1311022003}
+  - component: {fileID: 1311022002}
+  - component: {fileID: 1311022001}
+  - component: {fileID: 1311022000}
+  - component: {fileID: 1311021999}
+  - component: {fileID: 1311021998}
+  - component: {fileID: 1311021997}
+  - component: {fileID: 1311021996}
+  m_Layer: 0
+  m_Name: Town Prefab (3)
+  m_TagString: Town
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1311021996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7979367727986862756, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+  maxHappiness: 100
+--- !u!114 &1311021997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1197983499366640401, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  maxHappinessAddition: 2
+  currentHappinessAddition: 0
+  luxeryConsumptionMultiplier: 0.01
+  listLength: 0
+  hasEnoughLuxeryItems: 1
+--- !u!114 &1311021998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6454009294984942803, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29300ba2047b672409cb56b7691db734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  foodConsumptionMultiplier: 0.01
+  hasEnoughFood: 1
+--- !u!114 &1311021999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3126d8c0eec7f644c96e1aece3042122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceList:
+  - name: Wood
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Rock
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Metal
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Fish
+    resourceClassification: 1
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Jewelry
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  defaultItemPrice: 100
+--- !u!114 &1311022000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f9a41d7bdbc13438811fdc2cf79fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  populationGrowthRateMultiplier: 1.1
+  populationGrowthRate: 1
+  lowFoodHappinessModifier: 3
+  weeklyDeathChance: 2
+  population: 250
+--- !u!114 &1311022001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6979857941857695232, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2cb0a85ca318340978547070310bfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  searchingState: 0
+  desiredResource: 
+  currentSearchIteration: 0
+--- !u!114 &1311022002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29d75d03817b784085261f968b731e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  closeTowns: []
+  closeTownDistance: 400
+  currentShips: 0
+  shipSlots: 1
+  desiredResourceName: 
+  merchantShip: {fileID: 2318830815864880411, guid: 469ca6ad5d15e144ab227ea2e91d7dc9, type: 3}
+  weeksBeforePriceChange: 10
+  sellPriceIncreaseMultiplier: 1.1
+  sellPriceDecreaseMultiplier: 0.99
+  sellStackSize: 0
+--- !u!114 &1311022003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fcc78c42198084ab3ec993332e974f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localSellPriceList: []
+  goldBalance: 5000
+--- !u!114 &1311022004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d53b2e94a281f347a8b4dc006e3f0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sellOrderList: []
+  sellStackSize: 10
+  maxSellOrderAmount: 10
+  weeksBeforePriceChange: 5
+  priceIncreaseMultiplier: 1.01
+  priceLowerMultiplier: 0.99
+--- !u!114 &1311022005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6839216672559925697, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dc2c83bd0ddf4741bce73c8ba2b8b73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  townLevel: 0
+  growthPopulationThreshold: 250
+  perGrowthPopMultiplier: 1.05
+  growthResourceThreshold: 10
+  perGrowthResourceMultiplier: 1.5
+  weeksBeforeTownShrink: 10
+  hasEnoughResources: 0
+  tempHasShrunk: 0
+--- !u!114 &1311022006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3671699066608020450, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35eb3462c28b1964eb2ceb04503b51ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  productionRate: 10
+  productionRateMultiplier: 1
+  maxBaselineProductionCap: 1
+  specializedTypeModifier: 10
+  weakResourceModifier: 0
+  specializedResourceName: 
+  omitedResourceName: 
+--- !u!114 &1311022007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1591568279041733141, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d34ed82b895c148a8a06fac6659589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceTypesList: 
+  resourceStocksList: 
+--- !u!212 &1311022008
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8900154958841437063, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 669993945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311021995}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -603925637
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1297381242, guid: d3d842deb675d59498950d731b3eaa6f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 1
+  m_SpriteTileMode: 1
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!4 &1363294413
 Transform:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
   m_PrefabInstance: {fileID: 1539357063}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -11.8, y: 12.8, z: -7.84472}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1268564977}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1363294414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7979367727986862756, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+  maxHappiness: 100
+--- !u!114 &1363294415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1197983499366640401, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  maxHappinessAddition: 2
+  currentHappinessAddition: 0
+  luxeryConsumptionMultiplier: 0.01
+  listLength: 0
+  hasEnoughLuxeryItems: 1
+--- !u!114 &1363294416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6454009294984942803, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29300ba2047b672409cb56b7691db734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  foodConsumptionMultiplier: 0.01
+  hasEnoughFood: 1
+--- !u!114 &1363294417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3126d8c0eec7f644c96e1aece3042122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceList:
+  - name: Wood
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Rock
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Metal
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Fish
+    resourceClassification: 1
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Jewelry
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  defaultItemPrice: 100
+--- !u!114 &1363294418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f9a41d7bdbc13438811fdc2cf79fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  populationGrowthRateMultiplier: 1.1
+  populationGrowthRate: 1
+  lowFoodHappinessModifier: 3
+  weeklyDeathChance: 2
+  population: 250
+--- !u!114 &1363294419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6979857941857695232, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2cb0a85ca318340978547070310bfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  searchingState: 0
+  desiredResource: 
+  currentSearchIteration: 0
+--- !u!114 &1363294420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29d75d03817b784085261f968b731e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  closeTowns: []
+  closeTownDistance: 400
+  currentShips: 0
+  shipSlots: 1
+  desiredResourceName: 
+  merchantShip: {fileID: 2318830815864880411, guid: 469ca6ad5d15e144ab227ea2e91d7dc9, type: 3}
+  weeksBeforePriceChange: 10
+  sellPriceIncreaseMultiplier: 1.5
+  sellPriceDecreaseMultiplier: 0.99
+  sellStackSize: 0
+--- !u!114 &1363294421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fcc78c42198084ab3ec993332e974f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localSellPriceList: []
+  goldBalance: 5000
+--- !u!114 &1363294422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d53b2e94a281f347a8b4dc006e3f0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sellOrderList: []
+  sellStackSize: 10
+  maxSellOrderAmount: 10
+  weeksBeforePriceChange: 5
+  priceIncreaseMultiplier: 1.01
+  priceLowerMultiplier: 0.99
+--- !u!114 &1363294423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6839216672559925697, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dc2c83bd0ddf4741bce73c8ba2b8b73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  townLevel: 0
+  growthPopulationThreshold: 250
+  perGrowthPopMultiplier: 1.05
+  growthResourceThreshold: 10
+  perGrowthResourceMultiplier: 1.5
+  weeksBeforeTownShrink: 10
+  hasEnoughResources: 0
+  tempHasShrunk: 0
+--- !u!114 &1363294424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3671699066608020450, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35eb3462c28b1964eb2ceb04503b51ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  productionRate: 10
+  productionRateMultiplier: 1
+  maxBaselineProductionCap: 1
+  specializedTypeModifier: 10
+  weakResourceModifier: 0
+  specializedResourceName: 
+  omitedResourceName: 
+--- !u!114 &1363294425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1591568279041733141, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d34ed82b895c148a8a06fac6659589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceTypesList: 
+  resourceStocksList: 
+--- !u!212 &1363294426
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8900154958841437063, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1539357063}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218411217}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -603925637
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1297381242, guid: d3d842deb675d59498950d731b3eaa6f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 1
+  m_SpriteTileMode: 1
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &1364444531
 GameObject:
   m_ObjectHideFlags: 0
@@ -805410,6 +807200,352 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+--- !u!1 &1722683143
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 109623532}
+  - component: {fileID: 1722683156}
+  - component: {fileID: 1722683155}
+  - component: {fileID: 1722683154}
+  - component: {fileID: 1722683153}
+  - component: {fileID: 1722683152}
+  - component: {fileID: 1722683151}
+  - component: {fileID: 1722683150}
+  - component: {fileID: 1722683149}
+  - component: {fileID: 1722683148}
+  - component: {fileID: 1722683147}
+  - component: {fileID: 1722683146}
+  - component: {fileID: 1722683145}
+  - component: {fileID: 1722683144}
+  m_Layer: 0
+  m_Name: Town Prefab (4)
+  m_TagString: Town
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1722683144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7979367727986862756, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b7e0b7ac31c8bc4790924e5b3ca9163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  happiness: 1
+  maxHappiness: 100
+--- !u!114 &1722683145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1197983499366640401, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abd69b61a1884de4895dc2731fe6e29d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  luxeryVariety: 0
+  maxHappinessAddition: 2
+  currentHappinessAddition: 0
+  luxeryConsumptionMultiplier: 0.01
+  listLength: 0
+  hasEnoughLuxeryItems: 1
+--- !u!114 &1722683146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6454009294984942803, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29300ba2047b672409cb56b7691db734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  foodConsumptionMultiplier: 0.01
+  hasEnoughFood: 1
+--- !u!114 &1722683147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3126d8c0eec7f644c96e1aece3042122, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceList:
+  - name: Wood
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Rock
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Metal
+    resourceClassification: 0
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Fish
+    resourceClassification: 1
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Jewelry
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  - name: Clothing
+    resourceClassification: 2
+    trueStock: 0
+    stock: 0
+    excessStock: 0
+    sellPrice: 50
+    buyPrice: 0
+    specialtyProductionRateMultipler: 0
+    currentSellOrderAmount: 0
+    weeksSinceLastSell: 0
+    weeksSinceLastBuy: 0
+  defaultItemPrice: 100
+--- !u!114 &1722683148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9f9a41d7bdbc13438811fdc2cf79fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  populationGrowthRateMultiplier: 1.1
+  populationGrowthRate: 1
+  lowFoodHappinessModifier: 3
+  weeklyDeathChance: 2
+  population: 250
+--- !u!114 &1722683149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6979857941857695232, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d2cb0a85ca318340978547070310bfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  searchingState: 0
+  desiredResource: 
+  currentSearchIteration: 0
+--- !u!114 &1722683150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b29d75d03817b784085261f968b731e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  closeTowns: []
+  closeTownDistance: 400
+  currentShips: 0
+  shipSlots: 1
+  desiredResourceName: 
+  merchantShip: {fileID: 2318830815864880411, guid: 469ca6ad5d15e144ab227ea2e91d7dc9, type: 3}
+  weeksBeforePriceChange: 10
+  sellPriceIncreaseMultiplier: 1.1
+  sellPriceDecreaseMultiplier: 0.99
+  sellStackSize: 0
+--- !u!114 &1722683151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6fcc78c42198084ab3ec993332e974f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localSellPriceList: []
+  goldBalance: 5000
+--- !u!114 &1722683152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d53b2e94a281f347a8b4dc006e3f0d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sellOrderList: []
+  sellStackSize: 10
+  maxSellOrderAmount: 10
+  weeksBeforePriceChange: 5
+  priceIncreaseMultiplier: 1.01
+  priceLowerMultiplier: 0.99
+--- !u!114 &1722683153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 6839216672559925697, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dc2c83bd0ddf4741bce73c8ba2b8b73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  townLevel: 0
+  growthPopulationThreshold: 250
+  perGrowthPopMultiplier: 1.05
+  growthResourceThreshold: 10
+  perGrowthResourceMultiplier: 1.5
+  weeksBeforeTownShrink: 10
+  hasEnoughResources: 0
+  tempHasShrunk: 0
+--- !u!114 &1722683154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 3671699066608020450, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35eb3462c28b1964eb2ceb04503b51ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  productionRate: 10
+  productionRateMultiplier: 1
+  maxBaselineProductionCap: 1
+  specializedTypeModifier: 10
+  weakResourceModifier: 0
+  specializedResourceName: 
+  omitedResourceName: 
+--- !u!114 &1722683155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 1591568279041733141, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d34ed82b895c148a8a06fac6659589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  resourceTypesList: 
+  resourceStocksList: 
+--- !u!212 &1722683156
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 8900154958841437063, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_PrefabInstance: {fileID: 1278345409}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722683143}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -603925637
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 1297381242, guid: d3d842deb675d59498950d731b3eaa6f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 1
+  m_SpriteTileMode: 1
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &1735532216
 GameObject:
   m_ObjectHideFlags: 0
@@ -805701,12 +807837,12 @@ Transform:
   - {fileID: 487370946}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &1802241517164283627 stripped
+--- !u!4 &2647833998863766773 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-  m_PrefabInstance: {fileID: 5549817692403989889}
+  m_CorrespondingSourceObject: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
+  m_PrefabInstance: {fileID: 5231316424257257428}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &5549817692403989889
+--- !u!1001 &5231316424257257428
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -805714,91 +807850,55 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1268564977}
     m_Modifications:
-    - target: {fileID: 3373776656649612348, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: m_Name
-      value: Town Prefab (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 5469093659497234866, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: lowFoodHappinessModifier
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 6920867806326379096, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: goldBalance
-      value: 5000
-      objectReference: {fileID: 0}
-    - target: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: priceLowerMultiplier
-      value: 0.99
-      objectReference: {fileID: 0}
-    - target: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: weeksBeforePriceChange
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 7227902592763317900, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: priceIncreaseMultiplier
-      value: 1.01
-      objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.2
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalPosition.y
       value: 11.2
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalPosition.z
       value: -7.84472
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalRotation.x
       value: -0
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalRotation.y
       value: -0
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalRotation.z
       value: -0
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7618427245808380276, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+    - target: {fileID: 1179338296052428718, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: shipSlots
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: closeTownDistance
-      value: 400
-      objectReference: {fileID: 0}
-    - target: {fileID: 7818830317179674509, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: sellPriceDecreaseMultiplier
-      value: 0.99
-      objectReference: {fileID: 0}
-    - target: {fileID: 8792393926367616775, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
-      propertyPath: defaultItemPrice
-      value: 100
+    - target: {fileID: 3498221959914875124, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
+      propertyPath: m_Name
+      value: Town Prefab (2)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 27179b1235f4b214a9ea0a623f4d0cdc, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: bdbfb9e9bc23afc469405856c7f1b8f8, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

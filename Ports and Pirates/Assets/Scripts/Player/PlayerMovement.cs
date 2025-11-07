@@ -9,7 +9,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] Vector3 directionToGo;
     public Vector3 nodePos;
     [SerializeField] float nodeDistanceBuffer;
-    [SerializeField] Vector2 worldPosition;
+    [SerializeField] Vector3 worldPosition;
     [SerializeField] Camera cam;
     NavMeshAgent playerAgent;
     public bool isMoving;
@@ -27,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
         nodePos = transform.position;
         playerAgent = GetComponent<NavMeshAgent>();
         path = new NavMeshPath();
+        GetComponent<NavMeshAgent>().updateRotation = true;
     }
     private void FixedUpdate()
     {
@@ -45,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
         //always try to move
-        if (Vector2.Distance(transform.position, nodePos) > nodeDistanceBuffer)
+        if (Vector3.Distance(transform.position, nodePos) > nodeDistanceBuffer)
         {
             Move();
         }
@@ -60,9 +61,14 @@ public class PlayerMovement : MonoBehaviour
     void SpawnNode()
     {
         //method to set a coordinate to mouse's position on the screen
-        Vector2 screenPosition = new Vector2(Input.mousePosition.x, Input.mousePosition.y);
-       worldPosition = cam.ScreenToWorldPoint(screenPosition);
-        nodePos = worldPosition;
+     
+        var ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        var hit = new RaycastHit();
+
+        if(Physics.Raycast(ray, out hit))
+        {
+            nodePos = hit.point;
+        }
         
     }
     void Move()
@@ -88,14 +94,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Rotate()
     {
-        //make players rotation look just dandy
-        if(directionToGo.x < 0)
-        {
-            transform.rotation = Quaternion.Euler(0,180,0);
-        }    else
-        {
-            transform.rotation = Quaternion.Euler(0, 0, 0);
-        }
+      //  transform.LookAt(new Vector3(nodePos.x, transform.position.y, nodePos.z));
     }
 
     void CheckForMoveMent()

@@ -15,7 +15,7 @@ public class MerchantShipMovement : MonoBehaviour
     public float snapValue;
     Vector3 oldPos;
 
-    public Vector2 destination;
+    public Vector3 destination;
     public NavMeshPath path;
 
     public bool hasClearPath;
@@ -25,7 +25,7 @@ public class MerchantShipMovement : MonoBehaviour
         nodePos = transform.position;
         shipAgent = GetComponent<NavMeshAgent>();
         path = new NavMeshPath();
-
+        GetComponent<NavMeshAgent>().updateRotation = true;
         SpawnNode();
         directionToGo = nodePos - transform.position;
     }
@@ -38,7 +38,7 @@ public class MerchantShipMovement : MonoBehaviour
     {
 
         //always try to move
-        if (Vector2.Distance(transform.position, nodePos) > nodeDistanceBuffer)
+        if (Vector3.Distance(transform.position, nodePos) > nodeDistanceBuffer)
         {
             Move();
         }
@@ -52,7 +52,11 @@ public class MerchantShipMovement : MonoBehaviour
     }
     void SpawnNode()
     {
-       nodePos = destination;
+       
+        
+            nodePos = destination;
+        
+      
     }
     void Move()
     {
@@ -72,15 +76,7 @@ public class MerchantShipMovement : MonoBehaviour
 
     void Rotate()
     {
-        //make players rotation look just dandy
-        if (directionToGo.x < 0)
-        {
-            transform.rotation = Quaternion.Euler(0, 180, 0);
-        }
-        else
-        {
-            transform.rotation = Quaternion.Euler(0, 0, 0);
-        }
+       
     }
 
     void CheckForMoveMent()
