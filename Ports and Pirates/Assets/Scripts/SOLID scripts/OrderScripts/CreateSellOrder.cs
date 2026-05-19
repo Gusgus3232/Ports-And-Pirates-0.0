@@ -80,7 +80,7 @@ public class CreateSellOrder : MonoBehaviour
                stockStorage.resourceList[i].currentSellOrderAmount ++;   
             }
         }
-    }
+    }//test
     void TransferExcessResoruces(int itemIndex)
     {
         int amountToTransfer = stockStorage.resourceList[itemIndex].stock - (int)townGrow.growthResourceThreshold;

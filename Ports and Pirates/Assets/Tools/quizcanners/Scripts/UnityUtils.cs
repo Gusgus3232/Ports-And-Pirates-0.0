@@ -1028,7 +1028,7 @@ namespace QuizCannersUtilities {
                 !renderer ? null : (Application.isPlaying ? renderer.material : renderer.sharedMaterial);
         
         #if UNITY_EDITOR
-        private static List<string> GetFields(this Material m, MaterialProperty.PropType type)
+        private static List<string> GetFields(this Material m, UnityEngine.Rendering.ShaderPropertyType type)
                 {
                     var fNames = new List<string>();
 
@@ -1048,7 +1048,7 @@ namespace QuizCannersUtilities {
                     }
 
                     if (props == null) return fNames;
-                    fNames.AddRange(from p in props where p.type == type select p.name);
+                    fNames.AddRange(from p in props where p.propertyType == type select p.name);
 
                     return fNames;
                 }
@@ -1056,8 +1056,8 @@ namespace QuizCannersUtilities {
         public static List<string> GetFloatFields(this Material m)
         {
 #if UNITY_EDITOR
-            var l = m.GetFields(MaterialProperty.PropType.Float);
-            l.AddRange(m.GetFields(MaterialProperty.PropType.Range));
+            var l = m.GetFields(UnityEngine.Rendering.ShaderPropertyType.Float);
+            l.AddRange(m.GetFields(UnityEngine.Rendering.ShaderPropertyType.Range));
             return l;
 #else
             return new List<string>();
@@ -1068,7 +1068,7 @@ namespace QuizCannersUtilities {
         {
 #if UNITY_EDITOR
             
-             return m.GetFields(MaterialProperty.PropType.Texture);
+             return m.GetFields(UnityEngine.Rendering.ShaderPropertyType.Texture);
        
 #else
             return new List<string>();
@@ -1080,7 +1080,7 @@ namespace QuizCannersUtilities {
         #if UNITY_EDITOR
             {
                 var lst = new List<ShaderProperty.TextureValue>();
-                foreach (var n in m.GetFields(MaterialProperty.PropType.Texture))
+                foreach (var n in m.GetFields(UnityEngine.Rendering.ShaderPropertyType.Texture))
                     lst.Add(new ShaderProperty.TextureValue(n));
 
                 return lst;
@@ -1094,7 +1094,7 @@ namespace QuizCannersUtilities {
                 {
 
         #if UNITY_EDITOR
-                    return m.GetFields(MaterialProperty.PropType.Color);
+                    return m.GetFields(UnityEngine.Rendering.ShaderPropertyType.Color);
         #else
                     return new List<string>();
         #endif
