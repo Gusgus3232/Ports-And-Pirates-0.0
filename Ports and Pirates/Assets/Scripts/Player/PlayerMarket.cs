@@ -1,47 +1,48 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
 
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.InputSystem;
 public class PlayerMarket : MonoBehaviour
 {
-    public int goldBalance;
-    public float woodBalance;
-    public float rockBalance;
-
-   
     [SerializeField] bool isInShop;
-    
+    [SerializeField] bool isNearTown;
+   
+    [SerializeField] float maxInteractionDistance;
 
-    public GameObject[] allTowns;
-
-    [SerializeField] float maxTownInteractionDistance;
-
-    PlayerMovement moveScript;
-    
+    public Transform currentTown;
+    Camera mainCamera;
     private void Awake()
     {
-        allTowns = GameObject.FindGameObjectsWithTag("Town");
-        moveScript = GetComponent<PlayerMovement>();
+        mainCamera = Camera.main;
     }
-    
-    // Update is called once per frame
-    void FixedUpdate()
-    {
-        CheckForTown();
-    }
-    void CheckForTown()
-    {
-        foreach (GameObject go in allTowns)       
-        {
-            //The legendary If statement to see if were close enough and have tapped the town
-           if(Vector3.Distance(go.transform.position, transform.position) < maxTownInteractionDistance)
-            {
 
-            }
-           
+    private void Update()
+    {
+        Mouse mouse = Mouse.current;
+
+        if(mouse.leftButton.wasPressedThisFrame)
+        {
+            Vector3 mousePos = mouse.position.ReadValue();
+            Ray ray = mainCamera.ScreenPointToRay(mousePos);
+
+            if (Physics.Raycast(ray, out RaycastHit hit) &&
+              
+               hit.collider.gameObject.CompareTag("Town"))
+            {
+                currentTown = hit.transform;
+            }        
         }
-        
+
+        if(currentTown != null && Vector3.Distance(transform.position, currentTown.transform.position) < maxInteractionDistance)
+        {
+            isNearTown = true;
+        }
+        else
+        {
+            isNearTown = false;
+        }
     }
+
 
 
 }

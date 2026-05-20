@@ -13,7 +13,7 @@ public class ResourceStockStorage : MonoBehaviour
     [SerializeField] List <int> resourceStocksList;
     CreateSellOrder sellOrderScript;
 
- private void Awake()
+   private void Awake()
    {
         CreateDictionaries();
   
